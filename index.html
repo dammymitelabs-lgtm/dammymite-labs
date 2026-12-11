@@ -1,55 +1,42 @@
-<!doctype html>
-<html lang="en" class="dark scroll-smooth">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DAMMYMITE LABS — Website Design &amp; Development | DESIGN. BUILD. GROW.</title>
-    <meta
-      name="description"
-      content="DAMMYMITE LABS designs and builds modern, responsive, high-performing websites and digital experiences that help businesses establish a powerful online presence and grow."
-    />
-    <meta
-      name="keywords"
-      content="DAMMYMITE LABS, website design, website development, UI/UX design, React developer, frontend development, landing pages, e-commerce websites, business websites"
-    />
-    <meta name="author" content="DAMMYMITE LABS" />
-    <meta name="theme-color" content="#05070D" />
-
-    <!-- Open Graph / Social -->
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="DAMMYMITE LABS — DESIGN. BUILD. GROW." />
-    <meta
-      property="og:description"
-      content="Professional Website Design & Development That Helps Your Business Grow."
-    />
-    <meta property="og:image" content="/logo.png" />
-
-    <!-- Twitter / X -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="DAMMYMITE LABS — Website Design & Development" />
-    <meta
-      name="twitter:description"
-      content="We Design. We Build. We Create Digital Experiences. DESIGN. BUILD. GROW."
-    />
-    <meta name="twitter:image" content="/logo.png" />
-
-    <!-- Official Logo Favicon -->
-    <link rel="icon" type="image/png" href="/logo.png" />
-    <link rel="apple-touch-icon" href="/logo.png" />
-
-    <!-- Hero poster (instant paint while the background video buffers) -->
-    <link rel="preload" as="image" href="/hero-poster.jpg" />
-
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body class="bg-[#05070D] text-white antialiased selection:bg-[#087BFF]/30 selection:text-[#00C8F5]">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Talamus Health connects patients and healthcare providers through a secure digital healthcare platform.">
+<title>Talamus Health | Connected Healthcare</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home"><span class="brand-mark">✚</span> TALAMUS</a>
+  <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+  <nav class="nav"><a href="#home">Home</a><a href="#about">About Us</a><a href="#contact">Contact Us</a></nav>
+  <div class="account"><button class="btn btn-outline" data-message="Sign in is a demo on this recreated portfolio website.">Sign in</button><button class="btn" data-message="Thanks for your interest. Contact Talamus Health to create an account.">Sign up</button></div>
+</header>
+<main id="home">
+<section class="hero">
+ <div class="hero-copy"><h1>TALAMUS HEALTH IS UNLOCKING ACCESS TO HEALTHCARE IN FRONTIER MARKETS</h1>
+ <p>Talamus is an innovative, safe, and hybrid cloud-based software for patients and healthcare providers to facilitate unrivaled quality healthcare. We link patients to an integrated healthcare value chain and provide hospitals, labs, pharmacies and imaging centers with a digital platform.</p>
+ <a class="btn" href="#contact">Sign up now</a></div>
+ <div class="hero-image"><img src="assets/doctor.png" alt="Healthcare professional holding a tablet"></div>
+ <a class="down-arrow" href="#benefits" aria-label="Scroll to benefits">↓</a>
+</section>
+<section class="benefits" id="benefits">
+ <article class="benefit-card"><h2>We Help Providers</h2><ul><li><span>▣</span>Go digital</li><li><span>♙</span>Become efficient</li><li><span>✚</span>Access more patients</li><li><span>◉</span>Save Money</li></ul></article>
+ <article class="benefit-card"><h2>We Help Patients</h2><ul><li><span>♙</span>Unlock access through open appointment system</li><li><span>▤</span>Save Money via price transparency</li><li><span>▣</span>Access their health data</li><li><span>⌕</span>Find healthcare Services</li></ul></article>
+</section>
+<section class="platform" id="about">
+ <div class="tabs" role="tablist" aria-label="Healthcare services">
+  <button class="tab active" data-tab="clinics" role="tab" aria-selected="true"><span>▦</span>Clinics/Hospitals</button>
+  <button class="tab" data-tab="pharmacies" role="tab" aria-selected="false"><span>◒</span>Pharmacies</button>
+  <button class="tab" data-tab="labs" role="tab" aria-selected="false"><span>⚗</span>Labs</button>
+  <button class="tab" data-tab="imaging" role="tab" aria-selected="false"><span>◎</span>Imaging Centers</button>
+  <button class="tab" data-tab="patients" role="tab" aria-selected="false"><span>♙</span>Patients</button>
+ </div>
+ <div class="platform-content"><div class="platform-copy"><p id="intro">We have created a simple, yet comprehensive interface to make the process of caring for your patient efficient without all the interruptions and paperwork. With Talamus you can:</p>
+ <ul id="feature-list"><li>Dictate your clinical note and have it neatly organized for you instantaneously.</li><li>Video conference with your patients anywhere, any time.</li><li>Receive notification of patient's medication compliance.</li><li>Receive reports from laboratories and imaging centers including critical images.</li><li>Access to patients records anywhere at any time.</li><li>Video conference with your colleagues for collaboration.</li><li>Manage staff schedules</li><li>Manage inpatient and outpatient activities</li><li>Manage your billing and collections.</li><li>Get insights into your operations through our data analytics.</li><li>...AND MUCH MORE.</li></ul>
+ <a class="btn" href="#contact">Sign Up Now</a></div><div class="dashboard"><img src="assets/dashboard.png" alt="Talamus healthcare management dashboard"></div></div>
+</section>
+</main>
+<footer id="contact"><div class="footer-links"><a href="#home">Home</a><a href="#about">About</a><a href="#contact">Privacy Policy</a><a href="#contact">Accra</a><a href="#contact">Lagos</a><a href="#contact">Harare</a><a href="#contact">Los Angeles</a></div><div class="footer-info"><strong>Talamus Health Inc.</strong><p>900 SOUTH FIGUEROA STREET, LOS ANGELES, CA, 90015, UNITED STATES</p><a href="tel:+14245229263">+1 424 522 9263</a> | <a href="mailto:info@talamushealth.com">INFO@TALAMUSHEALTH.COM</a></div></footer>
+<div class="toast" role="status" aria-live="polite"></div><script src="script.js"></script>
+</body></html>

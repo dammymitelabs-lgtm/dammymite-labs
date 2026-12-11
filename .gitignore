@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Uploaded files (your original uploads — not needed in the repo)
+uploads/
+
+# npm cache logs
+.npm/
+
+# Deployment zip (the repo itself is the source — no need to commit the zip)
+dammymite-labs.zip
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor / OS files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Python / ONNX cache
+.cache/
+
+# Extracted source images
+src_imgs/
